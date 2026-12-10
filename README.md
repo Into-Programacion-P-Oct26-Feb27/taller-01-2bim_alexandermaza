@@ -1,4 +1,6 @@
 # taller08-2bim
+##Integrantes
+###Maria Vargas-Alexander Maza
 
 ### Problema01 (for)
 Genere una solución en lenguaje java que dé como salida lo siguiente.
