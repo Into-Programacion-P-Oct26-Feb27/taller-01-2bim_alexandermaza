@@ -19,8 +19,8 @@ public class Problema03 {
             }
             System.out.println();
         }
-        for (int i = 5; i <= 1; i--) {
-            for (int contador = 5; contador <= i; contador--) {
+        for (int i = 5; i >= 1; i--) {
+            for (int contador = 1; contador <= i; contador++) {
                 
                 System.out.printf("%s", "*");
             }
